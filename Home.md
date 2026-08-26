@@ -1,4 +1,4 @@
-_Welcome to the official Minus Wiki! _
+_Welcome to the official Minus Wiki!_
 
 This guide will help you understand how to use the app to track your expenses efficiently, whether you're setting up your first budget or mastering advanced features like the calculator numpad and recurring reminders.
 
