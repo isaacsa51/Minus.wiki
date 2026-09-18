@@ -20,7 +20,6 @@ Minus is a calculator-style budget tracker. You type an amount, tap the checkmar
 | Understand or fix notifications                                | [[Notifications and Reminders]]                       |
 | Read my spending charts and the savings recommendation         | [[Analytics]]                                         |
 | Back up, restore, or know where my data lives                  | [[Data Handling and Privacy]]                         |
-| See every setting explained                                    | [[Settings Reference]]                                |
 | Put Minus on my home screen, quick settings or watch           | [[Widgets and Quick Actions]] · [[Wear OS Companion]] |
 | See real-world setups                                          | [[Examples and Use Cases]]                            |
 | Something is not working                                       | [[FAQ]]                                               |
