@@ -1,0 +1,1 @@
+**_Minus, your money, minus the guesswork · [Report a bug](https://github.com/isaacsa51/Minus/issues/new?template=bug_report.md) · [Request a feature](https://github.com/isaacsa51/Minus/issues/new?template=feature_request.md) · [Help translate on Crowdin](https://crowdin.com/project/minus-budget-tracker-app)_**
