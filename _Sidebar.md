@@ -16,6 +16,5 @@
 
 **Data & configuration**
 - [[Data Handling and Privacy]]
-- [[Settings Reference]]
 - [[Widgets and Quick Actions]]
 - [[Wear OS Companion]]
