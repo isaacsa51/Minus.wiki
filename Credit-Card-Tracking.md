@@ -37,8 +37,8 @@ Example: cutoff day **25**. The statement closing on 25 March is due on **14 Apr
 2. Tap it. The **first time**, Minus asks for your **cutoff day** (1–31) and stores it with the budget settings.
 3. Save as usual.
 
-> 🖼️ **Image placeholder** · `assets/components/credit-toggle.gif`
-> _Suggested capture: toggling the card icon, the cutoff-day dialog, and the CREDIT badge on the saved item._
+<img width="574" height="300" alt="image" src="https://github.com/user-attachments/assets/ba5e5ed8-a1f3-443d-baf7-16e43ae1f1ea" />
+
 
 The item shows a **CREDIT** badge in History with *"Cutoff in N days"* (or *"Cutoff today"*). Recurring expenses can be credit too — every generated charge inherits the flag, and "Mark as paid" creates a credit transaction. You can toggle the flag later from the transaction editor.
 
@@ -65,8 +65,8 @@ In **Analytics** the **Total owed** card lists what you currently owe. Tap it to
 
 Marking a credit transaction as paid doesn't create a new transaction or change your budget — it only removes it from the owed total. (You already deducted the money when you spent it; paying the bank is the same money leaving your account.)
 
-> 🖼️ **Image placeholder** · `assets/components/credit-owed-sheet.png`
-> _Suggested capture: the Total owed card and the sheet with "Mark all as paid"._
+<img width="595" height="1128" alt="image" src="https://github.com/user-attachments/assets/756247e6-0833-4ed4-96a8-162b6c28ed57" />
+
 
 ---
 
