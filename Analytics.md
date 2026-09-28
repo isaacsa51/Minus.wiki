@@ -2,8 +2,8 @@
 
 The Analytics screen (bar-chart button in the editor) turns the current period — or any archived one — into cards, charts and a savings recommendation. Everything is computed on the device from your transactions; nothing is uploaded.
 
-> 🖼️ **Image placeholder** · `assets/screens/analytics-full.png`
-> _Suggested capture: a long screenshot of the whole Analytics page mid-period._
+> <img width="591" height="1153" alt="image" src="https://github.com/user-attachments/assets/d8a84e58-d53c-4c26-9927-c55b111a3456" />
+
 
 **On this page**
 
@@ -34,8 +34,8 @@ A line/bar graph of your spending across the period, with:
 - **View mode:** *Trend* (cumulative spending over the period, with the **previous period** drawn as a comparison line) or *Categories* (bars per category).
 - **Navigation:** swipe or use the arrows to move between blocks; at *Days* granularity, tap a day to open that day's expenses.
 
-> 🖼️ **Image placeholder** · `assets/components/analytics-graph.gif`
-> _Suggested capture: switching Trend → Categories and changing granularity._
+> <img width="591" height="1183" alt="changelog" src="https://github.com/user-attachments/assets/5fcf97d0-95f3-4a7e-8b8f-3cc51450ae4f" />
+
 
 ---
 
@@ -58,7 +58,7 @@ A line/bar graph of your spending across the period, with:
 
 A donut of spending per category with a ranked list. Expenses saved without a category are grouped as **Uncategorized**; small slices are grouped as **Remaining**. Tap a slice or a name to open the **category details** sheet with that category's expenses and a detailed chart. Recurring charges are included under their category.
 
-> 🖼️ **Image placeholder** · `assets/components/analytics-categories.png`
+> <img width="591" height="1183" alt="changelog" src="https://github.com/user-attachments/assets/71d48bf2-21bb-4e77-bee8-386b2f72f188" />
 
 ---
 
@@ -66,7 +66,7 @@ A donut of spending per category with a ranked list. Expenses saved without a ca
 
 A month calendar where darker cells mean higher spending (legend: *Less → More*). Tap any day to see every expense registered on that date.
 
-> 🖼️ **Image placeholder** · `assets/components/analytics-heatmap.png`
+> <img width="576" height="399" alt="image" src="https://github.com/user-attachments/assets/5b6ad733-2298-49cc-8014-9bb621dbcb7a" />
 
 ---
 
@@ -80,7 +80,8 @@ Based on the **50/30/20 rule** by default — or whatever split you set in **Set
 
 Presets: **Balanced** 50/30/20, **Aggressive saver** 40/20/40, **Conservative** 70/20/10, or **Custom** with sliders (must add up to 100 %).
 
-> 🖼️ **Image placeholder** · `assets/components/analytics-savings.png`
+> <img width="579" height="495" alt="image" src="https://github.com/user-attachments/assets/bb9d9918-279d-4f54-8101-2db70e56e685" />
+
 
 ---
 
@@ -90,8 +91,7 @@ Tap the **history icon** in the header. Every archived period is listed with its
 
 Tap a period to switch the whole Analytics screen to it (a *historical view*): same graph, cards and charts, plus its transaction history. To **edit or delete** an expense there, Minus asks *"Modify Past Period Expense?"* and then requires **biometric authentication** (fingerprint / face). The unlock lasts until you leave the historical view.
 
-> 🖼️ **Image placeholder** · `assets/components/analytics-past-periods.gif`
-> _Suggested capture: opening the Past periods sheet and selecting one._
+> <img width="585" height="767" alt="image" src="https://github.com/user-attachments/assets/b0993f24-f4a1-48cb-9231-2a742fa6f413" />
 
 ---
 
