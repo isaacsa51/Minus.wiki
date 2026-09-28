@@ -4,9 +4,6 @@ Welcome to the official **Minus** wiki — the user guide and the "how does it a
 
 Minus is a calculator-style budget tracker. You type an amount, tap the checkmark, and the app immediately tells you how much you can still spend **today**, **this week**, **this biweek** or **this month**. Everything runs on your device — no account, no server, no sync.
 
-<img width="597" height="1194" alt="image" src="https://github.com/user-attachments/assets/c41c4ec5-4701-4207-a41f-9505cd514c16" />
-
-
 ***
 
 
