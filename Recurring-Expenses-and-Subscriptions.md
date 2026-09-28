@@ -25,9 +25,6 @@ Subscriptions, rent, gym, insurance — anything that charges you on a schedule.
    - **Limit date** — the last day the subscription is valid. Defaults to three months after the end of the current period; up to one year ahead. A charge is never generated after this date.
 4. **Save**.
 
-> 🖼️ **Image placeholder** · `assets/components/recurrent-create.gif`
-> _Suggested capture: typing 9.99, "Spotify", toggling Recurrent, picking Monthly on day 15, saving._
-
 If you leave the category empty the template is called "Weekly / Biweekly / Monthly subscription without name".
 
 You can also turn an existing expense into a recurring one from the [Transaction editor](Components#transaction-editor) (swipe the item right → Recurrent toggle).
@@ -84,9 +81,6 @@ A resolved occurrence is never generated again, and the notification for that da
 ## The Subscriptions screen
 
 Open it from the **Recurring** card in Analytics.
-
-> 🖼️ **Image placeholder** · `assets/components/subscriptions-views.gif`
-> _Suggested capture: the hero card, then switching Whole period → Weekly → Category._
 
 - **Hero card** — your **monthly commitment**: weekly amounts × 4.33, biweekly × 2.17, monthly × 1, summed. Plus "N active · next up in X days".
 - **Due today** card, when something is due.
