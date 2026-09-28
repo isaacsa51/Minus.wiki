@@ -35,8 +35,8 @@ Everything else about the two builds is identical.
 2. Install **Minus Wear** on the watch — from Google Play on the watch, or sideload the wear APK from [GitHub Releases](https://github.com/isaacsa51/Minus/releases).
 3. Open the watch app. It asks the phone for the current budget state and your recent expenses; the overview appears once the phone answers.
 
-> 🖼️ **Image placeholder** · `assets/screens/wear-overview.png`
-> _Suggested capture: the watch overview screen with the budget pill and days left._
+> <img width="422" height="398" alt="image" src="https://github.com/user-attachments/assets/fa83bf6a-dd33-48b0-a038-f4e39a9b3efb" />
+
 
 ---
 
@@ -50,8 +50,8 @@ Three screens, navigated by tapping (with the usual Wear OS swipe-back gesture):
 | **Amount** | A round/square-friendly numpad with decimal point and a *Clear amount* action. |
 | **Category** | Your most recent categories from the phone as a tap-to-pick list, or type one. **Save** sends the expense. |
 
-> 🖼️ **Image placeholder** · `assets/screens/wear-numpad.png`
-> _Suggested capture: the watch numpad and the category picker._
+> <img width="377" height="381" alt="image" src="https://github.com/user-attachments/assets/4c905b37-c17e-47bd-b16b-3e2345726f4e" />
+
 
 ---
 
