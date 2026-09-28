@@ -15,9 +15,6 @@ Ways to see or log your budget without opening the app.
 
 Nine widgets, all following your theme. Tapping any of them opens the app.
 
-> 🖼️ **Image placeholder** · `assets/screens/widgets-all.png`
-> _Suggested capture: a home screen with several widgets placed, or the in-app Widgets gallery._
-
 | Widget | Shows |
 |---|---|
 | **Add Expense** | A single "Add new expense" button. Opens the app straight to the numpad. |
@@ -47,4 +44,5 @@ Widgets show the same figures as the app: the whole-period totals, not the daily
 
 Pull down the notification shade, edit the tiles and add **Minus**. Tapping the tile opens the app (unlocking the phone first if needed) directly on the numpad. Handy for logging something in two taps.
 
-> 🖼️ **Image placeholder** · `assets/components/quick-settings-tile.png`
+<img width="590" height="660" alt="image" src="https://github.com/user-attachments/assets/ee1549a9-1f34-46e7-8bed-3446eced14c9" />
+
