@@ -15,15 +15,15 @@ Minus asks for two things at most: **notification permission** (so period-end an
 
 The first screen is a short welcome that summarizes what Minus does — set a budget, track expenses, recurring expenses, calculate on the fly, analytics, spend wisely. Tap **Continue** to set up your budget.
 
-> 🖼️ **Image placeholder** · `assets/screens/onboarding.gif`
-> _Suggested capture: the welcome screen and the transition into the budget setup sheet._
+<img width="488" height="1061" alt="image" src="https://github.com/user-attachments/assets/32ef52dd-73f4-4a73-b3ab-f5426ca39cf2" />
 
 ## Set up your budget
 
 Budget setup happens in the **Budget Period Sheet** (also called the _wallet_). You'll see the same sheet later whenever you tap the Budget Pill and choose **Edit Budget**, or when a period ends and you create the next one.
 
-> 🖼️ **Image placeholder** · `assets/screens/budget-setup.png`
-> _Suggested capture: the "New Budget Period" sheet with all fields filled._
+| <img width="389" height="501" alt="image" src="https://github.com/user-attachments/assets/6bddb9e9-481f-4a4d-b31c-c9fa9ef861d2" /> | <img width="591" height="1091" alt="image" src="https://github.com/user-attachments/assets/9f4aaa29-4a7b-42af-90b6-9119a1cb3033" /> |
+|------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------|
+
 
 Fill in, top to bottom:
 
@@ -76,8 +76,8 @@ Tap **Apply**. You're in.
 
 The Budget Pill drops by that amount right away. Pull the editor down to see the expense in **History**.
 
-> 🖼️ **Image placeholder** · `assets/screens/first-expense.gif`
-> _Suggested capture: typing 12.50, adding a "Coffee" category, tapping the checkmark, pill updating._
+<img width="591" height="1184" alt="changelog_1_3_0_41" src="https://github.com/user-attachments/assets/76b7a12d-a4a3-4a03-9399-a3580f9b610b" />
+
 
 ## The guided tutorial
 
