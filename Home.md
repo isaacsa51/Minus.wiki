@@ -4,8 +4,11 @@ Welcome to the official **Minus** wiki — the user guide and the "how does it a
 
 Minus is a calculator-style budget tracker. You type an amount, tap the checkmark, and the app immediately tells you how much you can still spend **today**, **this week**, **this biweek** or **this month**. Everything runs on your device — no account, no server, no sync.
 
-> 🖼️ **Image placeholder** · `assets/screens/home-hero.png`
-> _Suggested capture: the main screen with the Budget Pill, editor and numpad visible._
+<img width="597" height="1194" alt="image" src="https://github.com/user-attachments/assets/c41c4ec5-4701-4207-a41f-9505cd514c16" />
+
+
+***
+
 
 ## Where to start
 
@@ -49,16 +52,3 @@ Both variants share the same features otherwise. See [[Wear OS Companion]] for t
 - Bugs and ideas: [open an issue](https://github.com/isaacsa51/Minus/issues) or use **Settings → Found a bug?** inside the app, which packs the details (and an error log) into an email for you.
 - Code: read the [Contributing Guidelines](https://github.com/isaacsa51/Minus/blob/master/CONTRIBUTING.md) and the [Project Overview](https://github.com/isaacsa51/Minus/blob/master/PROJECT_OVERVIEW.md) for the architecture (Jetpack Compose, MVI, Hilt, Room, WorkManager + AlarmManager).
 - Translations: Minus is available in 13 languages through [Crowdin](https://crowdin.com/project/minus-budget-tracker-app). Any help checking or fixing translations is appreciated.
-
-## About the images in this wiki
-
-Pages in this wiki contain image placeholders that look like this:
-
-> 🖼️ **Image placeholder** · `assets/components/example.gif`
-> _Suggested capture: what the screenshot or GIF should show._
-
-They mark the spot where a screenshot or GIF goes. To fill one in, add the file to the `assets/` folder of the wiki repository and replace the placeholder with:
-
-```html
-<p align="center"><img src="assets/components/example.gif" width="280" alt="Example"></p>
-```
