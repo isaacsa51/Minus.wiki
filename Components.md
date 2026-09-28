@@ -37,8 +37,8 @@ To return from History to the numpad: **swipe sideways** anywhere on the list (a
 
 On tablets and wide screens the layout switches to two panes: a navigation rail (Analytics / Settings) plus the editor and numpad side by side, with History always visible.
 
-> 🖼️ **Image placeholder** · `assets/components/main-screen-states.gif`
-> _Suggested capture: dragging the editor down into History and swiping back._
+<img width="591" height="1184" alt="changelog_1_3_0_41" src="https://github.com/user-attachments/assets/5b728273-db7f-46c3-b52e-d2967d9007f1" />
+
 
 ---
 
@@ -46,8 +46,7 @@ On tablets and wide screens the layout switches to two panes: a navigation rail 
 
 The rounded card at the top of the editor. It is the app's single most important indicator.
 
-> 🖼️ **Image placeholder** · `assets/components/budget-pill.gif`
-> _Suggested capture: the pill with its progress fill, then tapping it to open the wallet._
+<img width="591" height="1184" alt="changelog_1_3_0_41" src="https://github.com/user-attachments/assets/37d83caa-d4c2-4ce8-a423-17c22ada2f18" />
 
 **What it shows**
 
@@ -60,7 +59,7 @@ The rounded card at the top of the editor. It is the app's single most important
 
 **Tap** it to open the [Budget Period Sheet](#budget-period-sheet-wallet). If there's a **pending surplus** from a previous period that you haven't decided on, the pill turns into a "Pending extra money — tap to manage" banner and tapping it re-opens the [Rollover dialog](#rollover-dialog).
 
-**No budget yet?** The pill says "No budget — Set up your budget" and tapping it opens the setup sheet.
+**No budget yet?** The pill says "Set up your budget" and tapping it opens the setup sheet.
 
 ---
 
@@ -68,8 +67,8 @@ The rounded card at the top of the editor. It is the app's single most important
 
 A familiar keyboard that takes up the bottom half of the screen.
 
-> 🖼️ **Image placeholder** · `assets/components/numpad-calc-mode.gif`
-> _Suggested capture: swiping up on the numpad to reveal ÷ × + − and =, running a calculation, saving._
+<img width="591" height="1184" alt="changelog_1_3_0_41" src="https://github.com/user-attachments/assets/8556b206-2027-445d-81a3-0924448ba5f7" />
+
 
 **Keys**
 
@@ -103,9 +102,6 @@ These show up in History as "Income Added" / "Deducted budget" and never count a
 
 The top half of the sheet. It has two faces:
 
-> 🖼️ **Image placeholder** · `assets/components/editor-idle-vs-editing.png`
-> _Suggested capture: side by side — idle (blinking cursor) and editing (amount typed, toggles visible)._
-
 **Idle** — the Budget Pill on the left, the **Analytics** (bar chart) and **Settings** (gear) buttons on the right, and a blinking cursor where the amount will appear.
 
 **Editing** — as soon as there's input:
@@ -123,8 +119,7 @@ Tap the amount area at any time to focus the numpad.
 
 Categories are free-text labels ("Coffee", "Groceries", "Rent"). Minus stores them and ranks them by how often you use them.
 
-> 🖼️ **Image placeholder** · `assets/components/category-picker.gif`
-> _Suggested capture: tapping the tag, typing "Gro", picking "Groceries" from the suggestions._
+<img width="591" height="655" alt="changelog_1_3_0_41" src="https://github.com/user-attachments/assets/44222bd7-54c4-4be5-a97e-6bb91d2453e0" />
 
 - **Tag row.** Your saved categories appear as chips, most-used first. Tap one to apply it. **Long-press** a chip to hide it from the list (a hidden category comes back automatically the next time you type its exact name).
 - **Typing.** Tap the tag and type. Suggestions filter as you type; tapping a suggestion fills it in. Saving an expense with a new name creates the category.
@@ -140,8 +135,7 @@ Categories feed the category chart, the subscriptions category view and the CSV 
 
 Opens when you tap the Budget Pill. It has a **view** mode and an **edit** mode.
 
-> 🖼️ **Image placeholder** · `assets/components/wallet-view-mode.png`
-> _Suggested capture: the wallet in view mode with the split toggle and calculated amount card._
+<img width="381" height="603" alt="image" src="https://github.com/user-attachments/assets/91004976-823b-463f-8b81-9d6278162b92" />
 
 **View mode**
 
@@ -155,17 +149,11 @@ Opens when you tap the Budget Pill. It has a **view** mode and an **edit** mode.
 
 **Edit mode** — the form described in [[Getting Started]]: Budget, Period (date range + view period), Remaining strategy, Split mode, Currency. When you're editing an existing period the previous values are shown for reference. The sheet title is "New Budget Period" when a period has ended and you're creating the next one.
 
-> 🖼️ **Image placeholder** · `assets/components/wallet-edit-mode.png`
-> _Suggested capture: edit mode with the date range picker open._
-
 ---
 
 ## History
 
 The full-screen ledger you get by dragging the editor down. From top to bottom:
-
-> 🖼️ **Image placeholder** · `assets/components/history-overview.gif`
-> _Suggested capture: scrolling through the sections; expanding a date group._
 
 1. **Budget display** — total budget, spent, days left, and (if credit tracking is on) the total owed.
 2. **Recurrent payments on this period** — subscriptions that will still charge before the period ends, each with "Today / Tomorrow / In N days". Shown as **vertical list** rows or **horizontal ticket cards** (Settings → Recurrent payments view mode). Collapsible.
@@ -179,8 +167,7 @@ The full-screen ledger you get by dragging the editor down. From top to bottom:
 
 Every transaction row in History (and in Analytics' day and category views).
 
-> 🖼️ **Image placeholder** · `assets/components/expense-item-swipes.gif`
-> _Suggested capture: swipe right (edit), swipe left (delete + Undo snackbar), tap to expand._
+<img width="591" height="1183" alt="changelog_1_3_0_41" src="https://github.com/user-attachments/assets/a9594382-d3e8-4d52-a907-46ffd31c0514" />
 
 | Gesture | Result |
 |---|---|
@@ -196,8 +183,8 @@ Rows carry small badges: a repeat icon for recurring charges, **CREDIT** for car
 
 A full-screen editor for a single transaction, opened by swiping an item right.
 
-> 🖼️ **Image placeholder** · `assets/components/transaction-editor.png`
-> _Suggested capture: editing an expense with the date picker open._
+<img width="597" height="1137" alt="image" src="https://github.com/user-attachments/assets/d5600fd3-f279-4bf3-8c82-60219c4a249f" />
+
 
 You can change the **amount** (numpad, calculation mode included), the **date** and **time**, the **category**, the **note** (if enabled), toggle **credit**, and toggle **recurrent** — turning recurrence on opens the recurrence sheet with frequency, end date and billing day. The trash key deletes the transaction. An amount of zero can't be saved.
 
@@ -209,8 +196,8 @@ Editing an expense that belongs to a **past period** (from Analytics → Past pe
 
 Shown when you save with the **Recurrent** toggle on.
 
-> 🖼️ **Image placeholder** · `assets/components/recurrent-dialog.png`
-> _Suggested capture: the dialog with Monthly selected and the billing-day stepper._
+<img width="492" height="881" alt="image" src="https://github.com/user-attachments/assets/0022ce9f-216f-4c24-a290-6d93a38ae273" />
+
 
 - **Frequency:** Weekly, Biweekly or Monthly.
 - **Day N of each month:** a stepper (1–31) for the billing day, shown for Monthly. Defaults to today's day of month (capped at 28).
@@ -225,8 +212,8 @@ Full behaviour in [[Recurring Expenses and Subscriptions]].
 
 Appears on app start after a period has ended with money left over and your strategy is **Ask me always** (or when you finalize a period early).
 
-> 🖼️ **Image placeholder** · `assets/components/rollover-dialog.png`
-> _Suggested capture: the "Period finished" dialog with the three options._
+<img width="401" height="675" alt="image" src="https://github.com/user-attachments/assets/6c3071fd-ffea-4f6d-a460-bf1653fb6867" />
+
 
 Options: **Split equally** (spread the surplus over every day of the next budget), **Add to today** (all of it on the first day) or **Discard remaining budget** (go straight to Analytics). If you dismiss the dialog, the surplus stays *pending* and the Budget Pill shows a "Pending extra money" banner until you decide. See [[Period Lifecycle and Rollover]].
 
@@ -236,17 +223,14 @@ Options: **Split equally** (spread the surplus over every day of the next budget
 
 Opened from the bar-chart button in the editor. Covered in full in [[Analytics]].
 
-> 🖼️ **Image placeholder** · `assets/components/analytics-overview.gif`
-> _Suggested capture: scrolling the analytics cards; opening Past periods._
+<img width="591" height="1183" alt="changelog_1_3_0_41" src="https://github.com/user-attachments/assets/284d3b89-42ca-4f44-962a-f7acba0b113f" />
+
 
 ---
 
 ## Subscriptions screen
 
-Opened from Analytics (the "Recurring" card). A dedicated view of all recurring payments with a monthly-commitment info, due-soon list, weekly calendar and category breakdown. Covered in [[Recurring Expenses and Subscriptions]].
-
-> 🖼️ **Image placeholder** · `assets/components/subscriptions-screen.png`
-> _Suggested capture: the hero card and the "Due soon" list._
+<img width="594" height="1156" alt="image" src="https://github.com/user-attachments/assets/f05b0e4c-d0b6-42c8-aa31-3621dd1adfa2" />
 
 ---
 
@@ -259,8 +243,7 @@ Opened from the gear button. Grouped into Appearance, Features, Savings, Notific
 > [!NOTE]
 > While this features are present, 100% of them just change small things regarding the calculation and logic of the app itself, apart from the proximation of CC spending usage.
 
-> 🖼️ **Image placeholder** · `assets/components/settings-feature-lab.png`
-> _Suggested capture: the Extra features screen with two toggles on._
+<img width="592" height="1153" alt="image" src="https://github.com/user-attachments/assets/71eaaf18-8c9e-43fe-8002-4ea2a5fcad3d" />
 
 ---
 
@@ -268,7 +251,8 @@ Opened from the gear button. Grouped into Appearance, Features, Savings, Notific
 
 After you update the app, a bottom sheet lists the features, improvements and bug fixes of the new version (shown once per version). You can re-open it any time from **Settings → What's New**, which also keeps a history of previous versions.
 
-> 🖼️ **Image placeholder** · `assets/components/changelog-sheet.png`
+<img width="592" height="982" alt="image" src="https://github.com/user-attachments/assets/f43a9268-5794-46a2-a764-eed780c52d85" />
+
 
 ---
 
@@ -276,8 +260,8 @@ After you update the app, a bottom sheet lists the features, improvements and bu
 
 Blurs every amount in the app so you can open Minus in public.
 
-> 🖼️ **Image placeholder** · `assets/components/privacy-mode.gif`
-> _Suggested capture: covering the top of the phone with a hand; amounts blurring; a "Privacy mode enabled" toast._
+<img width="591" height="1183" alt="changelog_1_3_0_41" src="https://github.com/user-attachments/assets/f2790a8b-f11d-4b1e-ba53-002ae61ee840" />
+
 
 Two ways to toggle it:
 
